@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="register">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Create an account</h1>
+    <p class="intro">Keep track of your submitted demo reports.</p>
+    <p class="notice demo-note"><strong>Demo only:</strong> Use an @example.com email and the test password <strong>fixit-demo</strong>. This is not real authentication. Do not use your real credentials.</p>
+    <form id="account-form" novalidate>
+      <label for="name">Name (fictional)</label>
+      <input id="name" class="contact-input" maxlength="80" autocomplete="off" required placeholder="Demo Citizen">
+      <label for="email">Demo email address</label>
+      <input id="email" class="contact-input" type="email" maxlength="100" autocomplete="off" required placeholder="citizen@example.com">
+      <label for="password">Test password</label>
+      <input id="password" class="contact-input" type="password" autocomplete="new-password" required placeholder="fixit-demo">
+      <label for="confirm">Confirm test password</label>
+      <input id="confirm" class="contact-input" type="password" autocomplete="new-password" required placeholder="Repeat test password">
+      <p class="error" role="alert" id="form-error" hidden></p>
+      <div class="actions"><a class="button secondary" href="login.html">Back</a><button class="button" type="submit">Create account</button></div>
+    </form>
+    <a href="login.html">Already registered? Log in</a>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

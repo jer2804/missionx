@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact details | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <p class="step">Step 4 of 4</p>
+    <div class="progress" aria-hidden="true"><span class="active"></span><span class="active"></span><span class="active"></span><span class="active"></span></div>
+    <h1>Your contact details</h1>
+    <p class="intro">Provide contact details if you would like the Council to follow up in the intended service.</p>
+    <form id="step-form" novalidate>
+      <label class="choice" for="anonymous">
+        <input type="checkbox" id="anonymous" name="anonymous">
+        I would like to report anonymously
+      </label>
+      <p class="help">Anonymous reports are not linked to a demo account and cannot appear in My Reports.</p>
+      <div id="contact-fields">
+        <label for="name">Full name (optional)</label>
+        <input class="contact-input" id="name" type="text" maxlength="80" autocomplete="off" placeholder="Enter a fictional name">
+        <label for="email">Email address (optional)</label>
+        <input class="contact-input" id="email" type="email" maxlength="120" autocomplete="off" placeholder="name@example.com">
+      </div>
+      <section class="notice" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Your privacy matters</h2>
+        <p>This prototype does not send or save contact details. Use fictional details only.</p>
+      </section>
+      <section class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Your report</h2>
+        <dl>
+          <dt>Issue type</dt><dd id="review-type"></dd>
+          <dt>Description</dt><dd id="review-description"></dd>
+          <dt>Location</dt><dd id="review-location"></dd>
+          <dt>Photo</dt><dd id="review-photo"></dd>
+        </dl>
+      </section>
+      <p id="loading" class="loading" role="status" hidden>Saving your demo report...</p>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <a class="button secondary" href="location.html">Back</a>
+        <button class="button" type="submit" id="continue">Submit report</button>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

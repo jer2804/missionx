@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="location">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <p class="step">Step 3 of 4</p>
+    <div class="progress" aria-hidden="true"><span class="active"></span><span class="active"></span><span class="active"></span><span></span></div>
+    <h1>Where is the issue?</h1>
+    <p class="intro">Enter an address or use the location feature.</p>
+    <form id="step-form" novalidate>
+      <label for="address">Address or location (required)</label>
+      <input class="contact-input" id="address" maxlength="150" required placeholder="e.g. 12 Example Street, Māngere" aria-describedby="location-help">
+      <p class="help" id="location-help">Enter a fictional address for testing. Device location is optional and only fills this field.</p>
+      <button class="button secondary" type="button" id="use-location">Use my current location</button>
+      <p id="location-status" role="status" class="help"></p>
+      <figure class="map">
+        <img src="assets/location-map.svg" alt="Example street layout with a location pin">
+        <figcaption class="help">Illustrative map only. It does not show your current location.</figcaption>
+      </figure>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <a class="button secondary" href="issue-details.html">Back</a>
+        <button class="button" type="submit" id="continue">Confirm location</button>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reports | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="my-reports">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>My Reports</h1>
+    <p class="intro">See reports saved in this browser and example Council updates.</p>
+    <p id="signed-in-as" class="help"></p>
+    <section id="reports" aria-label="Your saved reports"></section>
+    <section id="examples" aria-labelledby="example-title">
+      <h2 id="example-title">Example progress updates</h2>
+      <article class="report-card"><h3>FX-001 | Pothole</h3><p class="status-pill">In progress</p><p>Example: Assigned to the road maintenance team.</p></article>
+      <article class="report-card"><h3>FX-002 | Graffiti</h3><p class="status-pill resolved">Resolved</p><p>Example: Graffiti has been removed.</p></article>
+    </section>
+    <div class="actions"><a class="button secondary" href="index.html">Return home</a><a class="button" href="issue-type.html" id="start-report">Report another issue</a></div>
+    <button class="button secondary" type="button" id="logout">Log out</button>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue type | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="issue-type">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <p class="step">Step 1 of 4</p>
+    <div class="progress" aria-hidden="true"><span class="active"></span><span></span><span></span><span></span></div>
+    <h1>What needs fixing?</h1>
+    <p class="intro">Choose the issue that best matches.</p>
+    <form id="step-form" novalidate>
+      <fieldset id="issue-options">
+        <legend>Issue type (required)</legend>
+        <label class="choice"><input type="radio" name="issue" value="pothole" required> Pothole</label>
+        <label class="choice"><input type="radio" name="issue" value="graffiti"> Graffiti</label>
+        <label class="choice"><input type="radio" name="issue" value="streetlight"> Broken streetlight</label>
+        <label class="choice"><input type="radio" name="issue" value="dumping"> Illegal rubbish dumping</label>
+        <label class="choice"><input type="radio" name="issue" value="other"> Other / not sure</label>
+      </fieldset>
+      <div id="other-field" hidden>
+        <label for="other">What type of issue?</label>
+        <input class="contact-input" id="other" maxlength="80" disabled placeholder="Describe the issue type">
+      </div>
+      <p class="help">Not a Council issue? <a href="other-services.html">Contact the appropriate service.</a> For emergencies call 111.</p>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <a class="button secondary" href="index.html">Back</a>
+        <button class="button" type="submit" id="continue">Continue</button>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

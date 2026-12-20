@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue details | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="issue-details">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <p class="step">Step 2 of 4</p>
+    <div class="progress" aria-hidden="true"><span class="active"></span><span class="active"></span><span></span><span></span></div>
+    <h1>Describe the issue</h1>
+    <p class="intro">Tell us what you noticed.</p>
+    <form id="step-form" novalidate>
+      <label for="description">Description (required)</label>
+      <textarea id="description" required maxlength="300" aria-describedby="description-help" placeholder="What is damaged or needs attention?"></textarea>
+      <p class="counter" id="counter">0 / 300 characters</p>
+      <p class="help" id="description-help">Use fictional information for this prototype. Maximum 300 characters.</p>
+      <div class="upload">
+        <label for="photo">Photo (optional)</label>
+        <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="photo-help">
+        <p class="help" id="photo-help">JPG, PNG or WebP up to 2 MB. Avoid personal information. The photo is previewed here only and is not saved.</p>
+        <img id="photo-preview" class="preview" alt="Preview of your selected issue photo" hidden>
+        <p id="photo-status" role="status"></p>
+        <button type="button" id="remove-photo" class="button secondary" hidden>Remove photo</button>
+      </div>
+      <p class="error" id="form-error" role="alert" hidden></p>
+      <div class="actions">
+        <a class="button secondary" href="issue-type.html">Back</a>
+        <button class="button" type="submit" id="continue">Continue</button>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>

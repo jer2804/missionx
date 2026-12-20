@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | FixIt</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="header-content">
+      <a class="brand" href="index.html">FixIt</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a id="account-link" href="login.html">My Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main class="home-page" id="main" tabindex="-1">
+    <section class="home">
+      <p class="eyebrow">Your neighbourhood matters</p>
+      <h1>Help fix our community</h1>
+      <p class="intro">Report a local issue and help make our streets cleaner and safer for everyone.</p>
+      <div class="home-actions">
+        <a class="button" id="start-report" href="issue-type.html">Report an issue</a>
+        <a class="button secondary" id="home-account" href="login.html">Log in / My Reports</a>
+      </div>
+      <div class="notice">
+        <h2>What can I report?</h2>
+        <p>Potholes, graffiti, broken streetlights and illegal rubbish dumping.</p>
+        <p>For immediate danger, call 111.</p>
+      </div>
+    </section>
+    <section class="how-it-works" aria-labelledby="how-title">
+      <h2 id="how-title">How FixIt works</h2>
+      <p class="intro">A few simple steps can help improve your neighbourhood.</p>
+      <ol class="how-steps">
+        <li><span class="step-number" aria-hidden="true">1</span><div><h3>Report an issue</h3><p>Tell us what needs fixing and where it is. Add a photo if you can.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">2</span><div><h3>Council reviews it</h3><p>In the intended service, your report is sent to the appropriate team for review.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">3</span><div><h3>Follow the progress</h3><p>Sign in to view demo reports linked to your account.</p></div></li>
+      </ol>
+    </section>
+    <section class="maintenance" aria-labelledby="maintenance-title">
+      <p class="eyebrow">Looking after our neighbourhood</p>
+      <h2 id="maintenance-title">Community maintenance</h2>
+      <p class="intro">See how local issues are being reported and resolved.</p>
+      <figure class="maintenance-map">
+        <img src="assets/maintenance-map.svg" alt="Illustrative neighbourhood map with two reported issues, two in progress and one resolved.">
+        <figcaption>Example map only - not live council data.</figcaption>
+      </figure>
+      <div class="community-stats">
+        <div class="stat reported"><strong>24</strong><span>Reported</span></div>
+        <div class="stat ongoing"><strong>12</strong><span>In progress</span></div>
+        <div class="stat resolved"><strong>38</strong><span>Resolved</span></div>
+      </div>
+      <p class="help stats-note">Example community totals for this design preview.</p>
+    </section>
+  </main>
+  <noscript><p class="notice">Enable JavaScript to use the reporting features.</p></noscript>
+  <footer>FixIt | Educational prototype. Use fictional details only. No reports are sent to Council.</footer>
+</body>
+</html>
